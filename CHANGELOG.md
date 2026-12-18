@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.3.0](https://github.com/voxpupuli/onceover-codequality/tree/v1.3.0) (2026-12-17)
+
+[Full Changelog](https://github.com/voxpupuli/onceover-codequality/compare/v1.2.0...v1.3.0)
+
+**Merged pull requests:**
+
+- Update onceover runtime dependency 5.0 -\> 6.0 [\#66](https://github.com/voxpupuli/onceover-codequality/pull/66) ([corporate-gadfly](https://github.com/corporate-gadfly))
+
 ## [v1.2.0](https://github.com/voxpupuli/onceover-codequality/tree/v1.2.0) (2026-03-18)
 
 [Full Changelog](https://github.com/voxpupuli/onceover-codequality/compare/v1.1.0...v1.2.0)
